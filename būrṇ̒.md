@@ -1,1 +1,1 @@
-# [[bū]][[rṇ̒]]
+# [[bū]][rṇ̒](https://github.com/sinisa632/taj-r/wiki/brib%C5%ABr%E1%B9%87%CC%92)
