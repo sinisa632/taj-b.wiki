@@ -1,1 +1,1 @@
-# [[b]][n]()
+# [[b]][n](https://github.com/sinisa632/taj-n/wiki/bn)
